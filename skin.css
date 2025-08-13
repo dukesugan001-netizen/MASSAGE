@@ -1,0 +1,113 @@
+.care0{
+    display: flex;
+    height: 10%;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+.me h1 a{
+    text-decoration: none;
+
+}
+.me p a{
+    text-decoration: none;
+    font-size: 7.5px;
+}
+
+.care0 li a{
+    text-decoration: none;
+    
+
+}
+.care0 button a{
+    color: white;
+    text-decoration: none;
+}
+.care0 button{
+    background-color: rgb(237, 194, 22);
+    border: none;
+    border-radius: 10px;
+    font-weight: 400;
+}
+.care1{
+    height: 30vh;
+    width: 22%;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-image: url(./img20.jpg);
+    transition: 0.8s;
+    background-size: cover;
+    border-radius: 10px;
+
+}
+.care1:hover{
+    transform: scale(1.1);
+}
+.care2{
+    height: 30vh;
+    width: 22%;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.care2 p a{
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.care2 button{
+    margin-left: 50px;
+    margin-top: 20px;
+    color:white;
+    background-color: rgb(237, 194, 22);
+    border-radius: 10px;
+    border: none;
+}
+.care3{
+    height: 65vh;
+    width: 22%;
+    margin-left: 26%;
+    margin-top: -333px;
+}
+.care3 h3 a{
+    text-decoration: none;
+    color: blueviolet;
+}
+.care3 p a{
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.care4{
+    height: 65vh;
+    width: 22%;
+    margin-left: 52%;
+    margin-top: -360px;
+}
+.care4 h3 a{
+    text-decoration: none;
+    color: blueviolet;
+}
+.care4 p a{
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.care5{
+    height: 65vh;
+    width: 22%;
+    margin-left: 77%;
+    margin-top: -360px;
+}
+.care5 h3 a{
+    text-decoration: none;
+    color: blueviolet;
+}
+.care5 p a{
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    margin-top: 20px;
+}

@@ -1,0 +1,116 @@
+
+.face0{
+    display: flex;
+    height: 10%;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+.me h1 a{
+    text-decoration: none;
+
+}
+.me p a{
+    text-decoration: none;
+    font-size: 7.5px;
+}
+
+.face0 li a{
+    text-decoration: none;
+    
+
+}
+.face0 button a{
+    color: white;
+    text-decoration: none;
+}
+.face0 button{
+    background-color: rgb(237, 194, 22);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 400;
+}
+.face1{
+    height: 30vh;
+    width: 22%;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-image: url(./img19.jpg);
+    transition: 0.8s;
+    background-size: cover;
+    border-radius: 10px;
+
+}
+.face1:hover{
+      transform: scale(1.1);
+}
+.face2{
+    height: 30vh;
+    width: 22%;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+.face2 p a{
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.face2 button{
+    margin-left: 50px;
+    margin-top: 20px;
+    color:black;
+    background-color: rgb(237, 194, 22);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+.face3{
+    height: 65vh;
+    width: 22%;
+    margin-left: 26%;
+    margin-top: -333px;
+}
+.face3 h3 a{
+    text-decoration: none;
+    color: blueviolet;
+}
+.face3 p a{
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.face4{
+    height: 65vh;
+    width: 22%;
+    margin-left: 52%;
+    margin-top: -360px;
+}
+.face4 h3 a{
+    text-decoration: none;
+    color: blueviolet;
+}
+.face4 p a{
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.face5{
+    height: 65vh;
+    width: 22%;
+    margin-left: 77%;
+    margin-top: -360px;
+}
+.face5 h3 a{
+    text-decoration: none;
+    color: blueviolet;
+}
+.face5 p a{
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    margin-top: 20px;
+}

@@ -1,0 +1,79 @@
+.help0{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+.me h1 a{
+    text-decoration: none;
+
+}
+.me p a{
+    text-decoration: none;
+    font-size: 7.5px;
+}
+
+.help0 li a{
+    text-decoration: none;
+    
+
+}
+.help0 button a{
+    color: white;
+    text-decoration: none;
+}
+.help0 button{
+    background-color: rgb(237, 194, 22);
+    border: none;
+    border-radius: 10px;
+    font-weight: 400;
+
+}
+.help1{
+    height: 35vh;
+    width: 30%;
+    margin-left: 20px;
+    margin-top: 30px;
+    background-image: url(./img18.jpg);
+    transition: 0.8s;
+    background-size: cover;
+    border-radius: 10px;
+
+}
+.help1:hover{
+    transform: scale(1.1);
+}
+.help2{
+    height: 30vh;
+    width: 30%;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.help2 p a{
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.help2 button{
+    margin-left: 80px;
+    background-color:  rgb(237, 194, 22);
+    color:white;
+    border: none;
+    border-radius: 10px;
+}
+.help3{
+    height: 40vh;
+    width: 30%;
+    margin-left: 45%;
+    margin-top: -370px;
+}
+.help3 h3 a{
+    text-decoration: none;
+    color: blueviolet;
+}
+.help3 p a{
+    text-decoration: none;
+    color: black;
+}
